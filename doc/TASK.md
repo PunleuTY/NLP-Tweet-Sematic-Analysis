@@ -6,13 +6,13 @@
 
 The project is divided into five main responsibilities. Each member owns a major component of the pipeline, with specific tasks and deliverables.
 
-| No. | Assigned Member | Main Responsibility | Primary Focus |
-| --- | --- | --- | --- |
-| 1 | Sam Sotheara  | EDA | Question-driven EDA |
-| 2 | Phon Seaklang | Text Preprocessing | Shared `clean()` pipeline, preprocessing ablations |
-| 3 | Ty Punleu | Text Representation | BoW, TF-IDF, GloVe, Skip-gram features |
-| 4 | Song Kimleangchhay | Model Training & Tuning | Classical and embedding-based classifiers, hyperparameter tuning |
-| 5 | Srey Sitharath | Evaluation, Comparison & Error Analysis | Metrics, final test run, comparison table, error analysis |
+| No. | Assigned Member    | Main Responsibility                     | Primary Focus                                                    |
+| --- | ------------------ | --------------------------------------- | ---------------------------------------------------------------- |
+| 1   | Sam Sotheara       | EDA                                     | Question-driven EDA                                              |
+| 2   | Phon Seaklang      | Text Preprocessing                      | Shared `clean()` pipeline, preprocessing ablations               |
+| 3   | Ty Punleu          | Text Representation                     | BoW, TF-IDF, GloVe, Skip-gram features                           |
+| 4   | Song Kimleangchhay | Model Training & Tuning                 | Classical and embedding-based classifiers, hyperparameter tuning |
+| 5   | Srey Sitharath     | Evaluation, Comparison & Error Analysis | Metrics, final test run, comparison table, error analysis        |
 
 Each member is responsible for implementing and documenting their assigned component. The project is also a shared learning exercise: all members must understand the complete pipeline and be able to explain and defend their own work and the whole system during the defense.
 
@@ -23,7 +23,9 @@ Each member is responsible for implementing and documenting their assigned compo
 ### 1. Sam Sotheara : EDA
 
 **Main responsibility:** Understand the dataset and be able to inteprete the dataset description and EDA process.
+
 #### Subtasks
+
 **2.1. Exploratory Data Analysis (`01_eda.ipynb`)**
 
 - Analyze class distribution and imbalance.
@@ -38,14 +40,14 @@ Each member is responsible for implementing and documenting their assigned compo
 1. `01_eda.ipynb`
 2. Report sections: Dataset and EDA.
 
-**Expected handover:** A documented of dataset and EDA process.
----
+## **Expected handover:** A documented of dataset and EDA process.
 
-### 2. Phon Seaklang:  Text Preprocessing
+### 2. Phon Seaklang: Text Preprocessing
 
 **Main responsibility:** Build the shared preprocessing pipeline used by every approach.
 
 #### Subtasks
+
 **2.1. Preprocessing Pipeline (`02_preprocessing.ipynb`)**
 
 - Lowercase, remove URLs, and handle `@user`.
@@ -70,7 +72,7 @@ Each member is responsible for implementing and documenting their assigned compo
 1. `02_preprocessing.ipynb`.
 2. `src/preprocess.py` with the shared `clean()` function.
 3. Processed datasets and preprocessing figures.
-4. Report sections:  Preprocessing.
+4. Report sections: Preprocessing.
 
 **Expected handover:** A documented, reusable preprocessing function and processed splits that all approaches use.
 
@@ -206,6 +208,7 @@ Each member is responsible for implementing and documenting their assigned compo
 The purpose of the project is to learn how an NLP classification system works, not to complete five independent coding tasks.
 
 ### 3.1. Project Setup and Flow discussion
+
 **Main responsibility:** Set up the repository and data, keep the pipeline consistent across notebooks, write the framing sections of the report, and submit the final ZIP.
 
 #### Subtasks
@@ -250,7 +253,6 @@ The purpose of the project is to learn how an NLP classification system works, n
 5. Final submission ZIP.
 
 **Expected handover:** A clean repository where every notebook runs in order and the dataset is included.
-
 
 ### 3.2. Understand the Complete Pipeline
 
@@ -304,13 +306,13 @@ All members should review misclassified tweets together and agree on the error c
 
 ## 4. Suggested Timeline
 
-| Week | Goal |
-|---|---|
-| 1 | Repository and data saved, EDA done, preprocessing function agreed |
-| 2 | Approach 1 baseline with validation scores, progress report filled |
-| 3 | Approach 2, preprocessing ablations, class-weight experiments |
-| 4 | Final test-set run, comparison table, error analysis, figures |
-| 5 | Report written and reviewed, notebooks re-run, ZIP submitted, defense prepared |
+| Week | Goal                                                                           |
+| ---- | ------------------------------------------------------------------------------ |
+| 1    | Repository and data saved, EDA done, preprocessing function agreed             |
+| 2    | Approach 1 baseline with validation scores, progress report filled             |
+| 3    | Approach 2, preprocessing ablations, class-weight experiments                  |
+| 4    | Final test-set run, comparison table, error analysis, figures                  |
+| 5    | Report written and reviewed, notebooks re-run, ZIP submitted, defense prepared |
 
 Status from `GUIDELINE.md`: notebooks 01, 02, and 03 are done. Remaining: notebook 04, notebook 05, the report, and the submission.
 

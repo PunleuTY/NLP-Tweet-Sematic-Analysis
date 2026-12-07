@@ -1,0 +1,31 @@
+{
+  "note": "Selected on validation only, then refit on train+validation. Test untouched.",
+  "classical": {
+    "representation": "tfidf_bi",
+    "variant": "clean_nostop_lemma",
+    "model": "svm",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced"
+    },
+    "features_folder": "../data/features/tfidf_bi__clean_nostop_lemma",
+    "use_scaler": false,
+    "val_accuracy": 0.6951871657754011,
+    "val_macro_f1": 0.6349826099436869,
+    "model_path": "../results/models/classical_best.joblib"
+  },
+  "embeddings": {
+    "representation": "glove_tfidf",
+    "variant": "clean_nostop",
+    "model": "lr",
+    "params": {
+      "clf__C": 1,
+      "clf__class_weight": null
+    },
+    "features_folder": "../data/features/glove_tfidf__clean_nostop",
+    "use_scaler": true,
+    "val_accuracy": 0.7005347593582888,
+    "val_macro_f1": 0.630605785504921,
+    "model_path": "../results/models/embeddings_best.joblib"
+  }
+}
