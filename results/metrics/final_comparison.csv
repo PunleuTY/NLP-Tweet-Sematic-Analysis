@@ -1,0 +1,8 @@
+Configuration,Classical,Embedding
+Stopword removal,Yes,Yes
+Lemmatization,Yes,No
+Representation,TF-IDF (1–2 grams),TF-IDF-weighted GloVe
+Classifier,Linear SVM,Logistic Regression
+Class weighting,Balanced,None
+Test accuracy,0.7086558761435608,0.7065446868402533
+Test macro-F1,0.6555803549224603,0.6612887852498956

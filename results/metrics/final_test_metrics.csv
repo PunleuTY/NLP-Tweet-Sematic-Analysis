@@ -1,0 +1,3 @@
+approach,test_samples,accuracy,macro_f1
+Classical,1421,0.7087,0.6556
+Embedding,1421,0.7065,0.6613
