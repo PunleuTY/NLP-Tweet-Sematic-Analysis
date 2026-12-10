@@ -1,0 +1,9 @@
+label_id,emotion,precision,recall,f1,support,approach
+0,Anger,0.7284,0.8172,0.7703,558,Classical
+1,Joy,0.7188,0.6927,0.7055,358,Classical
+2,Optimism,0.4615,0.4390,0.4500,123,Classical
+3,Sadness,0.7477,0.6518,0.6965,382,Classical
+0,Anger,0.7242,0.8047,0.7623,558,Embedding
+1,Joy,0.7417,0.6899,0.7149,358,Embedding
+2,Optimism,0.5500,0.4472,0.4933,123,Embedding
+3,Sadness,0.6875,0.6623,0.6747,382,Embedding
